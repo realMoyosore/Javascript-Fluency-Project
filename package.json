@@ -15,7 +15,9 @@
         "lint": "eslint .",
         "prepare": "simple-git-hooks"
     },
-    "dependencies": {},
+    "dependencies": {
+        "lint-staged": "^16.1.6"
+    },
     "devDependencies": {
         "@antfu/eslint-config": "^5.2.1",
         "eslint": "^9.34.0",

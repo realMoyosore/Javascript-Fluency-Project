@@ -1,6 +1,7 @@
 # AltSchool Assignment
 
-### Todo
+## Todo
+
 1. [ ] [Read about GitHub Actions](https://docs.github.com/en/actions/get-started/quickstart)
 2. [ ] [Read about Tests](https://betterstack.com/community/guides/testing/vitest-explained/)
 
